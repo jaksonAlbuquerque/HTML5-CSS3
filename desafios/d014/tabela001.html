@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Desafio de tabelas</title>
+    <style>
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      table {
+        border-collapse: collapse;
+        width: 600px;
+      }
+
+      th,
+      td {
+        border: 1px solid gray;
+        padding: 10px;
+      }
+
+      thead {
+        background-color: gray;
+        color: white;
+      }
+
+      .exatas,
+      .humanas {
+        background-color: gray;
+        color: white;
+        text-align: left;
+      }
+    </style>
+  </head>
+  <body>
+    <table>
+      <thead>
+        <th>Área</th>
+        <th>Disciplinas</th>
+        <th colspan="2" rowspan="2">Notas</th>
+        <th>Media</th>
+      </thead>
+      <tbody>
+        <tr>
+          <td rowspan="4">Exatas</td>
+          <td>Matemática</td>
+          <td>Nota 1</td>
+          <td>Nota 2</td>
+          <td>0.0</td>
+        </tr>
+        <tr>
+          <td>Física</td>
+          <td>0.0</td>
+          <td>0.0</td>
+          <td>0.0</td>
+        </tr>
+        <tr>
+          <td>Química</td>
+          <td>0.0</td>
+          <td>0.0</td>
+          <td>0.0</td>
+        </tr>
+        <tr>
+          <td>Biologia</td>
+          <td>0.0</td>
+          <td>0.0</td>
+          <td>0.0</td>
+        </tr>
+        <th colspan="4" class="exatas">Média de Exatas</th>
+        <tr>
+          <td rowspan="2">Humanas</td>
+        </tr>
+        <tr>
+          <td>História</td>
+          <td>0.0</td>
+          <td>0.0</td>
+          <td>0.0</td>
+        </tr>
+        <tr>
+          <td>Geografia</td>
+          <td>0.0</td>
+          <td>0.0</td>
+          <td>0.0</td>
+        </tr>
+        <th colspan="4" class="humanas">Média de Humanas</th>
+        <tr></tr>
+      </tbody>
+    </table>
+  </body>
+</html>

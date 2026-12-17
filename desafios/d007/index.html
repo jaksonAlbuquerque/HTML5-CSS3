@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Imagem Flexível</title>
+  </head>
+  <body>
+    <h1>Imagem Flexível</h1>
+    <p>
+      Você está a imagem completa? Experimente ampliar o tamanho da sua janela
+      para aproveitar a melhor experiência
+    </p>
+    <picture>
+      <!-- Tela Grande (Computadores) -->
+      <source media="(min-width: 1024px)" srcset="imagens/paisagem-g.png" />
+
+      <!-- Tela Média (Tablets) -->
+      <source media="(min-width: 768px)" srcset="imagens/paisagem-m.png" />
+
+      <!-- Tela Pequena (Celulares) e Padrão -->
+      <img
+        src="imagens/paisagem-p.png"
+        alt="Descrição da minha imagem"
+        style="width: 100%; height: auto"
+      />
+    </picture>
+  </body>
+</html>
